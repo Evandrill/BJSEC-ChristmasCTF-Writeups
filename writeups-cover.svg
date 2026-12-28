@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">BJSEC Christmas CTF 2026</title>
+  <desc id="desc">Illustration originale de trois cadeaux sous un sapin enneigé.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#102c3d"/>
+      <stop offset="1" stop-color="#071923"/>
+    </linearGradient>
+    <linearGradient id="tree" x2="0" y2="1">
+      <stop stop-color="#3d9b78"/>
+      <stop offset="1" stop-color="#14543f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#sky)"/>
+  <circle cx="1010" cy="72" r="37" fill="#f3d996" opacity=".92"/>
+  <g fill="#f3e8c7">
+    <circle cx="112" cy="58" r="3"/><circle cx="225" cy="126" r="2"/>
+    <circle cx="370" cy="48" r="2.5"/><circle cx="580" cy="85" r="2"/>
+    <circle cx="760" cy="38" r="2.5"/><circle cx="884" cy="130" r="2"/>
+    <circle cx="1105" cy="160" r="2.5"/>
+  </g>
+  <path d="M0 292 Q210 245 415 292 T830 286 T1200 290 V360 H0Z" fill="#dbe9e5"/>
+  <path d="M790 285 925 65 1060 285Z" fill="url(#tree)"/>
+  <path d="M822 229 925 92 1028 229Z" fill="#28785a"/>
+  <path d="M910 285h30v54h-30z" fill="#73503a"/>
+  <path d="m925 48 9 18 20 3-15 13 4 20-18-10-18 10 4-20-15-13 20-3z" fill="#f2ca6f"/>
+  <path d="M866 194h118M837 244h176" stroke="#f4d786" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#fff3c9">
+    <circle cx="878" cy="189" r="6"/><circle cx="927" cy="194" r="6"/>
+    <circle cx="968" cy="190" r="6"/><circle cx="854" cy="239" r="6"/>
+    <circle cx="906" cy="246" r="6"/><circle cx="965" cy="241" r="6"/>
+  </g>
+  <g>
+    <rect x="675" y="286" width="92" height="57" rx="5" fill="#b63f4b"/>
+    <path d="M713 286h17v57h-17zM675 305h92v13h-92z" fill="#f2d27e"/>
+    <rect x="1070" y="300" width="75" height="43" rx="5" fill="#267c64"/>
+    <path d="M1099 300h15v43h-15zM1070 315h75v12h-75z" fill="#f2d27e"/>
+  </g>
+  <text x="74" y="151" fill="#f3d996" font-family="Segoe UI, sans-serif" font-size="21" letter-spacing="5">BJSEC · CHRISTMAS CTF 2026</text>
+  <text x="70" y="211" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="47" font-weight="700">Des énigmes, expliquées simplement</text>
+  <text x="74" y="251" fill="#c6d9d4" font-family="Segoe UI, sans-serif" font-size="20">Writeups en français • résultats documentés • limites précisées</text>
+</svg>

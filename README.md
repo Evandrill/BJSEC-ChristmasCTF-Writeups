@@ -1,5 +1,7 @@
 # BJSEC ChristmasCTF 2026 : writeups de résolution
 
+![BJSEC ChristmasCTF 2026](writeups-cover.svg)
+
 Ce dépôt rassemble les writeups de résolution du BJSEC ChristmasCTF 2026
 (plateforme `christmasctf.bjsec.xyz`, édition de Noël 2026). Chaque challenge
 a son dossier à la racine, avec sa procédure de résolution (`resolution.md`)
@@ -15,7 +17,7 @@ et son solveur lorsqu'il en existe un.
 | [Welcome](./Welcome/) | Bienvenue | 50 | Résolu sur la plateforme (débloque les autres ateliers) | `BJSEC{bienvenue_94e8e350ad35}` |
 | [Asterion IR](./Asterion-IR/) | Miscellaneous | 308 | Résolu, confirmé en ligne | `BJSEC{4st3r10n_1r_4ut0m4t10n}` |
 | [Frostline Ledger](./Frostline-Ledger/) | Reverse Engineering | 257 | Résolu, validé par le service | `BJSEC{fr0stl1n3_pr00f_v4ult}` |
-| [Northstar Diagnostic](./Northstar-Diagnostic/) | Binary exploitation | 244 | Flag produit localement | `BJSEC{546316c7}` |
+| [Northstar Console](./Northstar-Console/) | Reverse Engineering | 500 | Résolu, flag produit par le binaire et vérifié | `BJSEC{546316c7}` |
 | [The Last Delivery](./The-Last-Delivery/) | Reverse Engineering | 500 | Replay validé en ligne | `BJSEC{l4st_d3l1v3ry_n0rthst4r}` |
 | [Santa's Silent Foundry](./Santas-Silent-Foundry/) | Cryptography | 100 | Résolu, confirmé en ligne | `BJSEC{SleighTalk_47_l3457_4_g00d_step_70_r3c0v3R_ouR_f4c7orY_675489}` |
 | [Gleta Elf tɔn](./Gleta-Elf-ton/) | Miscellaneous | 100 | Résolu localement | `BJSEC{Lutin_$r0pshipping_Sh0p_Secrets_2026}` |
@@ -48,7 +50,7 @@ chaque fois que c'est utile. Le dossier du challenge est le point de départ.
 | Frostline Ledger | `Frostline-Ledger/solve.py` | Python 3 standard |
 | Gleta Elf tɔn | `Gleta-Elf-ton/solve.py` | `numpy`, `Pillow`, `requests`, `scipy` |
 | Merry Cubing | `Merry-Cubing/solve.py` | Python 3 standard |
-| Northstar Diagnostic | `Northstar-Diagnostic/solve.py` | Python 3 standard |
+| Northstar Console | `Northstar-Console/solve.py` | Python 3 standard |
 | Santa's Silent Foundry | `Santas-Silent-Foundry/solve.py` | Python 3 standard |
 | The Last Delivery | `The-Last-Delivery/solve.py` | Python 3 standard |
 | Tres Dis Este Sanctum | `Tres-Dis-Este-Sanctum/solve.ps1` et `solve.sh` | PowerShell ou OpenSSL |

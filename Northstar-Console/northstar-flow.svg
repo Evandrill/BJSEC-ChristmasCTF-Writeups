@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
-  <title id="title">Étapes de résolution de Northstar Diagnostic</title>
+  <title id="title">Étapes de résolution de Northstar Console</title>
   <desc id="desc">Analyser le binaire, décoder la table, retrouver le ticket, calculer le hash et le mélange, flag.</desc>
   <rect width="1000" height="230" rx="22" fill="#102c3d"/>
   <g font-family="Segoe UI, sans-serif" text-anchor="middle">

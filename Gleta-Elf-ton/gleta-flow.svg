@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
+  <title id="title">Étapes de résolution de Gleta Elf tɔn</title>
+  <desc id="desc">Catalogue, métadonnées, filigranes cachés, ROT47, flag.</desc>
+  <rect width="1000" height="220" rx="22" fill="#102c3d"/>
+  <g font-family="Segoe UI, sans-serif" text-anchor="middle">
+    <g fill="#1c493f" stroke="#e9c76e" stroke-width="2">
+      <rect x="28" y="67" width="158" height="86" rx="14"/>
+      <rect x="226" y="67" width="158" height="86" rx="14"/>
+      <rect x="424" y="67" width="158" height="86" rx="14"/>
+      <rect x="622" y="67" width="158" height="86" rx="14"/>
+      <rect x="820" y="67" width="152" height="86" rx="14"/>
+    </g>
+    <g fill="#fff" font-size="18" font-weight="600">
+      <text x="107" y="103">Catalogue</text><text x="107" y="128">public</text>
+      <text x="305" y="103">Repères</text><text x="305" y="128">dans les photos</text>
+      <text x="503" y="103">Lettres</text><text x="503" y="128">discrètes</text>
+      <text x="701" y="103">ROT47</text><text x="701" y="128">décryptage</text>
+      <text x="896" y="116">Flag BJSEC</text>
+    </g>
+    <g fill="#e9c76e" font-size="30">
+      <text x="206" y="119">›</text><text x="404" y="119">›</text>
+      <text x="602" y="119">›</text><text x="800" y="119">›</text>
+    </g>
+  </g>
+</svg>

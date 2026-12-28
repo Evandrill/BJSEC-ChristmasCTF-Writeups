@@ -1,0 +1,31 @@
+# Fichiers binaires fournis par les challenges
+**/*.exe
+**/*.raw
+**/*.pcapng
+**/*.zip
+**/runnerd
+**/frostline
+**/sanctum
+**/tils
+**/gifts.enc
+**/maintenance-export.bin
+**/delivery.e07
+
+# Exports, preuves et sorties générées
+**/proof.bin
+**/gleta_cache/
+**/delivery-attempt.e07
+**/attempt.e07
+
+# Analyses temporaires et données extraites
+**/work/
+**/__pycache__/
+**/.venv/
+**/venv/
+**/node_modules/
+
+# Fichiers locaux qui ne font pas partie des writeups
+/.claude/
+/.github/modernize/.runtime/
+/.tmp_work/
+/.tmp_pdfcheck/

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
+  <title id="title">Étapes de résolution de Merry Cubing</title>
+  <desc id="desc">Lecture du JavaScript public, extraction de la clé, appel de l'API de déverrouillage, flag.</desc>
+  <rect width="1000" height="230" rx="22" fill="#102c3d"/>
+  <g font-family="Segoe UI, sans-serif" text-anchor="middle">
+    <g fill="#1c493f" stroke="#e9c76e" stroke-width="2">
+      <rect x="26" y="72" width="170" height="86" rx="14"/>
+      <rect x="226" y="72" width="170" height="86" rx="14"/>
+      <rect x="426" y="72" width="170" height="86" rx="14"/>
+      <rect x="626" y="72" width="170" height="86" rx="14"/>
+      <rect x="822" y="72" width="152" height="86" rx="14"/>
+    </g>
+    <g fill="#fff" font-size="18" font-weight="600">
+      <text x="111" y="108">Lire le code</text><text x="111" y="133">public maze.js</text>
+      <text x="311" y="108">Repérer la clé</text><text x="311" y="133">ORACLE 472951</text>
+      <text x="511" y="108">Normaliser</text><text x="511" y="133">ORACLE_472951</text>
+      <text x="711" y="108">Appeler l'API</text><text x="711" y="133">POST /api/unlock</text>
+      <text x="898" y="121">Flag BJSEC</text>
+    </g>
+    <g fill="#e9c76e" font-size="30">
+      <text x="210" y="124">›</text><text x="410" y="124">›</text>
+      <text x="610" y="124">›</text><text x="810" y="124">›</text>
+    </g>
+  </g>
+</svg>
